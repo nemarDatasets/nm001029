@@ -1,0 +1,3 @@
+name	type	units	low_cutoff	high_cutoff	sampling_frequency	status	status_description
+STN_bipolar_orig	SEEG	uV	n/a	n/a	22000	good	n/a
+STN_bipolar_stim	SEEG	uV	n/a	n/a	22000	good	n/a

@@ -1,0 +1,14 @@
+{
+  "TaskName": "dbsstim",
+  "SamplingFrequency": 22000.0,
+  "PowerLineFrequency": 50.0,
+  "SoftwareFilters": "n/a",
+  "iEEGReference": "bipolar",
+  "RecordingDuration": 60.005273,
+  "RecordingType": "continuous",
+  "EEGChannelCount": 0,
+  "ECOGChannelCount": 0,
+  "SEEGChannelCount": 2,
+  "DBSChannelCount": 0,
+  "MiscChannelCount": 0
+}

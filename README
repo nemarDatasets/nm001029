@@ -1,0 +1,13 @@
+# Replication Data for: Remove electrical stimulus artifact in local field potential recorded from subthalamic nucleus by using manifold denoising
+
+BIDS-formatted IEEG dataset prepared for open release on NEMAR under **CC0-1.0**.
+
+## Source & Attribution
+
+- **Source URL:** https://dataverse.harvard.edu/citation?persistentId=doi:10.7910/DVN/BN1PIR
+- **Source DOI:** 10.7910/dvn/bn1pir
+- **License:** CC0-1.0
+
+## Ethics Approval
+
+> Five patients undergoing bilateral STN DBS implantation for the treatment of advanced PD were recruited (CGMH-IRB No. 202300360B0). Clinical details of those patients are presented in Table 1. The details of the surgical procedures have been described in Chen et al. (2021). All such procedures were performed at Chang Gung Memorial Hospital, Linkou, Taoyuan, Taiwan, between 2020 and 2021. (elsevier_xml:10.1016/j.jneumeth.2023.110038)
