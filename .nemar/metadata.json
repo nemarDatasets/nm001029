@@ -1,57 +1,19 @@
 {
   "version": "2.0",
   "pipeline_stage": "validated",
+  "title": "Replication Data for: Remove electrical stimulus artifact in local field potential recorded from subthalamic nucleus by using manifold denoising",
+  "description": "Intracranial local field potential (LFP) recordings from the subthalamic nucleus of five patients with advanced Parkinson's disease undergoing bilateral deep brain stimulation (DBS) electrode implantation. The recordings contain electrical stimulus artifacts and were used to demonstrate artifact removal by manifold denoising. This is a signal-identical BIDS conversion of the original Harvard Dataverse replication data.",
+  "methods_description": "Recordings were obtained from five patients undergoing bilateral STN DBS implantation at Chang Gung Memorial Hospital, Linkou, Taiwan, between 2020 and 2021, during a DBS stimulation task (dbsstim).",
+  "license": "CC0-1.0",
+  "dataset_type": "raw",
   "authors": {
     "Liu, Tzu-chi": {
       "orcid": "0000-0003-1819-9022"
     }
   },
-  "related_identifiers": [
-    {
-      "identifier": "10.7910/dvn/bn1pir",
-      "identifier_type": "DOI",
-      "relation_type": "IsDerivedFrom"
-    },
-    {
-      "identifier": "10.1016/j.jneumeth.2023.110038",
-      "identifier_type": "DOI",
-      "relation_type": "IsDescribedBy"
-    },
-    {
-      "identifier": "https://github.com/nemarDatasets/nm001029",
-      "identifier_type": "URL",
-      "relation_type": "IsDescribedBy"
-    },
-    {
-      "identifier": "https://nemar.org/dataset/nm001029",
-      "identifier_type": "URL",
-      "relation_type": "IsDescribedBy"
-    }
-  ],
-  "title": "Replication Data for: Remove electrical stimulus artifact in local field potential recorded from subthalamic nucleus by using manifold denoising",
-  "license": "CC0-1.0",
-  "dataset_type": "raw",
-  "resource_type_general": "Dataset",
-  "modalities": [
-    "ieeg"
-  ],
-  "resource_type_specific": "iEEG Dataset",
-  "sizes": [
-    "453 MB (91 files)"
-  ],
-  "formats": [
-    ".eeg",
-    ".json",
-    ".tsv",
-    ".vhdr",
-    ".vmrk",
-    ".yml"
-  ],
-  "description": "Intracranial local field potential (LFP) recordings from the subthalamic nucleus (STN) of five patients with advanced Parkinson's disease undergoing bilateral deep brain stimulation (DBS) implantation. The recordings contain electrical stimulus artifacts and were used to demonstrate a manifold denoising approach for removing these artifacts. The dataset is a BIDS-formatted replication dataset for the associated Journal of Neuroscience Methods article.",
-  "methods_description": "Five patients with advanced Parkinson's disease underwent bilateral STN DBS implantation at Chang Gung Memorial Hospital, Linkou, Taoyuan, Taiwan, between 2020 and 2021. Local field potentials were recorded from the subthalamic nucleus during electrical stimulation.",
   "keywords": [
     {
-      "term": "iEEG"
+      "term": "intracranial EEG"
     },
     {
       "term": "local field potential"
@@ -78,5 +40,43 @@
       "term": "manifold denoising"
     }
   ],
-  "source_hash": "912d3de49810f0cf7f9180ec31be47eff2ff0f855c809fadd7839b13394b23e9"
+  "related_identifiers": [
+    {
+      "identifier": "10.7910/dvn/bn1pir",
+      "identifier_type": "DOI",
+      "relation_type": "IsDerivedFrom"
+    },
+    {
+      "identifier": "10.1016/j.jneumeth.2023.110038",
+      "identifier_type": "DOI",
+      "relation_type": "IsDescribedBy"
+    },
+    {
+      "identifier": "https://github.com/nemarDatasets/nm001029",
+      "identifier_type": "URL",
+      "relation_type": "IsDescribedBy"
+    },
+    {
+      "identifier": "https://nemar.org/dataset/nm001029",
+      "identifier_type": "URL",
+      "relation_type": "IsDescribedBy"
+    }
+  ],
+  "resource_type_general": "Dataset",
+  "resource_type_specific": "iEEG Dataset",
+  "modalities": [
+    "ieeg"
+  ],
+  "sizes": [
+    "453 MB (91 files)"
+  ],
+  "formats": [
+    ".eeg",
+    ".json",
+    ".tsv",
+    ".vhdr",
+    ".vmrk",
+    ".yml"
+  ],
+  "source_hash": "e71784130b764fccf81162fe5ccd69bc11ad632a1a35157fbe211de22ba8614a"
 }
