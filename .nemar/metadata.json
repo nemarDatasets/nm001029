@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "Replication Data for: Remove electrical stimulus artifact in local field potential recorded from subthalamic nucleus by using manifold denoising",
-  "description": "Intracranial local field potential (LFP) recordings from the subthalamic nucleus of five patients with advanced Parkinson's disease undergoing bilateral deep brain stimulation (DBS) electrode implantation. The recordings contain electrical stimulus artifacts and were used to demonstrate artifact removal by manifold denoising. This is a signal-identical BIDS conversion of the original Harvard Dataverse replication data.",
-  "methods_description": "Recordings were obtained from five patients undergoing bilateral STN DBS implantation at Chang Gung Memorial Hospital, Linkou, Taiwan, between 2020 and 2021, during a DBS stimulation task (dbsstim).",
+  "description": "A semi-realistic benchmark dataset of subthalamic nucleus (STN) local field potentials from five patients with advanced Parkinson's disease undergoing deep brain stimulation lead implantation. Each ~60 s recording pairs a base STN LFP recorded without stimulation with a version contaminated by electrical stimulation artifacts recorded in an agar brain phantom. It was released to validate the SMARTA manifold-denoising algorithm for removing stimulus artifacts.",
+  "methods_description": "Bipolar STN LFPs were recorded intraoperatively at 22,000 Hz at Chang Gung Memorial Hospital during bilateral STN DBS implantation. Stimulation artifacts recorded in an agar brain phantom were added to the human resting LFP between 10 and 50 s of each recording to create semi-realistic contaminated signals. Source MATLAB files were converted to BrainVision format without filtering or resampling.",
   "license": "CC0-1.0",
   "dataset_type": "raw",
   "authors": {
@@ -13,9 +13,6 @@
   },
   "keywords": [
     {
-      "term": "intracranial EEG"
-    },
-    {
       "term": "local field potential"
     },
     {
@@ -24,20 +21,23 @@
       "value_uri": "http://id.nlm.nih.gov/mesh/D020531"
     },
     {
-      "term": "Deep Brain Stimulation",
-      "subject_scheme": "MeSH",
-      "value_uri": "http://id.nlm.nih.gov/mesh/D046690"
-    },
-    {
       "term": "Parkinson Disease",
       "subject_scheme": "MeSH",
       "value_uri": "http://id.nlm.nih.gov/mesh/D010300"
+    },
+    {
+      "term": "Deep Brain Stimulation",
+      "subject_scheme": "MeSH",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D046690"
     },
     {
       "term": "stimulus artifact removal"
     },
     {
       "term": "manifold denoising"
+    },
+    {
+      "term": "iEEG"
     }
   ],
   "related_identifiers": [
@@ -78,5 +78,5 @@
     ".vmrk",
     ".yml"
   ],
-  "source_hash": "e71784130b764fccf81162fe5ccd69bc11ad632a1a35157fbe211de22ba8614a"
+  "source_hash": "fe0852b4c2c19b03c6df4409522fb9c7b1bb6d903954c2b3a8d6b725a25a6a9c"
 }
