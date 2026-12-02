@@ -3,7 +3,7 @@
   "BIDSVersion": "1.9.0",
   "DatasetType": "raw",
   "License": "CC0-1.0",
-  "Version": "1.0.1",
+  "Version": "1.0.2",
   "Authors": [
     "Liu, Tzu-chi"
   ],
@@ -17,7 +17,8 @@
   "SourceDatasets": [
     {
       "URL": "https://dataverse.harvard.edu/citation?persistentId=doi:10.7910/DVN/BN1PIR",
-      "DOI": "10.7910/dvn/bn1pir"
+      "DOI": "10.7910/dvn/bn1pir",
+      "Version": "1.0"
     }
   ],
   "HowToAcknowledge": "Please cite the original data release and associated publication listed in SourceDatasets and ReferencesAndLinks."
