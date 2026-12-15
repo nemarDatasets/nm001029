@@ -44,4 +44,4 @@ Liu, Tzu-chi. "Replication Data for: Remove electrical stimulus artifact in loca
 
 ## At a glance
 
-- 5 participant(s); 15 sessions; 45 BrainVision recording(s); 2 bipolar channels at 22,000 Hz; 0.750 h total; task(s): dbsstim (conversion is signal-identical; details in Conversion above).
+- 5 participant(s); 15 sessions; 45 BrainVision recording(s); 2 bipolar channels at 22,000 Hz; 0.750 h total; task(s): dbsstim (conversion is converted from upstream recordings; details in Conversion above).
