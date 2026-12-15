@@ -1,3 +1,6 @@
+1.0.3 2026-12-15
+  - Bumped version and updated CHANGES date to 2026-12-15.
+
 1.0.2 2026-12-02
   - dataset_description.json: pinned SourceDatasets[0].Version to 1.0 (Harvard Dataverse v1.0).
   - README: added What this dataset is, Source and license, Contents, Conversion, Known limitations, Ethics, and Citation sections derived strictly from the BIDS files, Harvard Dataverse record (10.7910/DVN/BN1PIR), and Liu et al. (2024), and fixed the At a glance section reference.
