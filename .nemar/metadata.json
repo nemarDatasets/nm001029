@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "Replication Data for: Remove electrical stimulus artifact in local field potential recorded from subthalamic nucleus by using manifold denoising",
-  "description": "A semi-realistic benchmark of subthalamic nucleus (STN) local field potential recordings from five patients with advanced Parkinson's disease undergoing deep brain stimulation lead implantation. Each ~60 s bipolar recording pairs baseline STN LFP with a version contaminated by electrical stimulation artifacts recorded in an agar brain phantom. The dataset supports validation of manifold-denoising (SMARTA) algorithms for stimulus artifact removal.",
-  "methods_description": "Bipolar STN LFPs were recorded intraoperatively at 22,000 Hz at Chang Gung Memorial Hospital from five patients with Parkinson's disease. Stimulation artifacts recorded in an agar brain phantom were added to the baseline LFP between 10 and 50 s of each recording to create semi-realistic contaminated signals. Source MATLAB files were converted to BrainVision format without filtering or resampling.",
+  "description": "A semi-realistic benchmark dataset of subthalamic nucleus (STN) local field potentials from five patients with advanced Parkinson's disease undergoing bilateral deep brain stimulation lead implantation. Each ~60 s recording pairs a base STN LFP with a version contaminated by electrical stimulation artifacts recorded in an agar brain phantom. The dataset was created to validate the SMARTA manifold-denoising algorithm for removing stimulus artifacts.",
+  "methods_description": "Bipolar STN LFPs were recorded intraoperatively at 22,000 Hz in 5 patients over 3 sessions with 3 runs each. Stimulation artifacts recorded in an agar brain phantom were added to the resting LFP between 10 and 50 s of each ~60 s recording. Source MATLAB files were converted to BrainVision format without filtering, resampling, or rescaling.",
   "license": "CC0-1.0",
   "dataset_type": "raw",
   "authors": {
@@ -26,7 +26,9 @@
       "value_uri": "http://id.nlm.nih.gov/mesh/D046690"
     },
     {
-      "term": "Parkinson's disease"
+      "term": "Parkinson Disease",
+      "subject_scheme": "MeSH",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D010300"
     },
     {
       "term": "stimulus artifact removal"
@@ -77,5 +79,5 @@
     ".vmrk",
     ".yml"
   ],
-  "source_hash": "fd404ddf53722ef07adfe9a6637529026cf7b12ae5bd546990c67cd42aedbf5c"
+  "source_hash": "7e77eae363d9717e25a555c9d6707e41c728d81ef503bdd771f5e5da70b57931"
 }
